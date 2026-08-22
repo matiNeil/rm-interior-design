@@ -21,7 +21,7 @@ export default function AboutPage() {
     <>
       <section className="relative flex h-[60vh] min-h-[420px] items-end overflow-hidden bg-charcoal text-ivory">
         <Image
-          src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=2200&q=80&auto=format&fit=crop"
+          src="/interior-kitchen-03.jpg"
           alt="Studio workspace with material samples"
           fill
           priority

@@ -13,7 +13,7 @@ export default function ProjectsPage() {
     <>
       <section className="relative flex h-[50vh] min-h-[380px] items-end overflow-hidden bg-charcoal text-ivory">
         <Image
-          src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=2200&q=80&auto=format&fit=crop"
+          src="/interior-living-01.jpg"
           alt="Styled bedroom interior with warm materials"
           fill
           priority

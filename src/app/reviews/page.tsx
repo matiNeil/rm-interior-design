@@ -32,7 +32,7 @@ export default function ReviewsPage() {
     <>
       <section className="relative flex h-[50vh] min-h-[380px] items-end overflow-hidden bg-charcoal text-ivory">
         <Image
-          src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=2200&q=80&auto=format&fit=crop"
+          src="/interior-living-02.jpg"
           alt="Softly styled bedroom interior"
           fill
           priority

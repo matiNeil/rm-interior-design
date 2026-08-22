@@ -139,13 +139,12 @@ export const projects: Project[] = [
     concept:
       "A warm, minimal renovation for a family home that opens the ground floor to light, built around natural stone, oak and hand-plastered walls.",
     materials: ["White oak", "Limewash plaster", "Travertine", "Brushed brass"],
-    cover:
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1600&q=80&auto=format&fit=crop",
+    cover: "/interior-living-01.jpg",
     gallery: [
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1600&q=80&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1600&q=80&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1600&q=80&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=1600&q=80&auto=format&fit=crop",
+      "/interior-living-01.jpg",
+      "/interior-kitchen-02.jpg",
+      "/interior-kitchen-04.jpg",
+      "/interior-living-03.jpg",
     ],
   },
   {
@@ -157,13 +156,12 @@ export const projects: Project[] = [
     concept:
       "A full reimagining of a family home, prioritising natural light and garden views with a restrained palette of stone, boucle and warm metals.",
     materials: ["Calacatta marble", "Boucle", "Smoked oak", "Antique brass"],
-    cover:
-      "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=1600&q=80&auto=format&fit=crop",
+    cover: "/interior-living-03.jpg",
     gallery: [
-      "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=1600&q=80&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=1600&q=80&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=1600&q=80&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1616137466211-f939a420be84?w=1600&q=80&auto=format&fit=crop",
+      "/interior-living-03.jpg",
+      "/interior-kitchen-01.jpg",
+      "/interior-living-02.jpg",
+      "/interior-kitchen-03.jpg",
     ],
   },
   {
@@ -175,13 +173,12 @@ export const projects: Project[] = [
     concept:
       "A considered refresh of an apartment interior, using texture and warm materials to make a compact footprint feel generous and calm.",
     materials: ["Oak veneer", "Venetian plaster", "Woven jute", "Powder-coated steel"],
-    cover:
-      "https://images.unsplash.com/photo-1554995207-c18c203602cb?w=1600&q=80&auto=format&fit=crop",
+    cover: "/interior-living-02.jpg",
     gallery: [
-      "https://images.unsplash.com/photo-1554995207-c18c203602cb?w=1600&q=80&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1618219944342-824e40a13285?w=1600&q=80&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=1600&q=80&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1592078615290-033ee584e267?w=1600&q=80&auto=format&fit=crop",
+      "/interior-living-02.jpg",
+      "/interior-kitchen-04.jpg",
+      "/interior-kitchen-01.jpg",
+      "/interior-living-01.jpg",
     ],
   },
   {
@@ -193,13 +190,12 @@ export const projects: Project[] = [
     concept:
       "A bedroom and living suite renovation built around soft, tactile materials and a muted, restful colour palette.",
     materials: ["Limewash", "Raw linen", "French oak", "Aged brass"],
-    cover:
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1600&q=80&auto=format&fit=crop",
+    cover: "/interior-kitchen-03.jpg",
     gallery: [
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1600&q=80&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1600&q=80&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1631889993959-41b4e9c6e3c5?w=1600&q=80&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1567016432779-094069958ea5?w=1600&q=80&auto=format&fit=crop",
+      "/interior-kitchen-03.jpg",
+      "/interior-living-01.jpg",
+      "/interior-kitchen-02.jpg",
+      "/interior-living-03.jpg",
     ],
   },
   {
@@ -211,13 +207,12 @@ export const projects: Project[] = [
     concept:
       "An open-plan kitchen and living renovation designed around natural light, durable stone surfaces and warm timber joinery.",
     materials: ["Reclaimed teak", "Terracotta tile", "Brushed brass", "Linen"],
-    cover:
-      "https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=1600&q=80&auto=format&fit=crop",
+    cover: "/interior-kitchen-01.jpg",
     gallery: [
-      "https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=1600&q=80&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1615529182904-14819c35db37?w=1600&q=80&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=1600&q=80&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1600121848594-d8644e57abab?w=1600&q=80&auto=format&fit=crop",
+      "/interior-kitchen-01.jpg",
+      "/interior-kitchen-02.jpg",
+      "/interior-kitchen-04.jpg",
+      "/interior-kitchen-03.jpg",
     ],
   },
   {
@@ -229,13 +224,12 @@ export const projects: Project[] = [
     concept:
       "A remote-managed holiday home project designed around the surrounding bushveld, with a muted, tactile palette suited to the setting.",
     materials: ["Rattan", "White oak", "Limewash plaster", "Stone"],
-    cover:
-      "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1600&q=80&auto=format&fit=crop",
+    cover: "/interior-kitchen-04.jpg",
     gallery: [
-      "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1600&q=80&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1600&q=80&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1560185893-a55cbc8c57e8?w=1600&q=80&auto=format&fit=crop",
-      "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?w=1600&q=80&auto=format&fit=crop",
+      "/interior-kitchen-04.jpg",
+      "/interior-living-02.jpg",
+      "/interior-kitchen-01.jpg",
+      "/interior-living-01.jpg",
     ],
   },
 ];

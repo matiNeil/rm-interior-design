@@ -57,7 +57,7 @@ export default function ContactPage() {
 
       <div className="relative min-h-[50vh] lg:min-h-full">
         <Image
-          src="https://images.unsplash.com/photo-1615529182904-14819c35db37?w=1600&q=80&auto=format&fit=crop"
+          src="/interior-kitchen-04.jpg"
           alt="Warm, considered kitchen interior"
           fill
           sizes="(min-width: 1024px) 50vw, 100vw"

@@ -13,7 +13,7 @@ export default function ServicesPage() {
     <>
       <section className="relative flex h-[50vh] min-h-[380px] items-end overflow-hidden bg-charcoal text-ivory">
         <Image
-          src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=2200&q=80&auto=format&fit=crop"
+          src="/interior-kitchen-01.jpg"
           alt="Considered kitchen interior with natural materials"
           fill
           priority

@@ -227,7 +227,7 @@ export default function Home() {
       {/* CTA */}
       <section className="relative overflow-hidden bg-charcoal py-28 text-ivory">
         <Image
-          src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=2000&q=80&auto=format&fit=crop"
+          src="/interior-living-03.jpg"
           alt="Warm, styled bedroom interior"
           fill
           sizes="100vw"
