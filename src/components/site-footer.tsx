@@ -73,6 +73,17 @@ export function SiteFooter() {
         </p>
         <p>{brand.location}</p>
       </div>
+      <div className="section flex justify-center border-t border-line/70 py-6 text-xs text-charcoal-soft">
+        <a
+          href="https://www.forgestackx.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="hover:opacity-80"
+        >
+          Powered by <span className="text-red-600">Forge</span>
+          <span className="text-blue-600">StackX</span>
+        </a>
+      </div>
     </footer>
   );
 }
