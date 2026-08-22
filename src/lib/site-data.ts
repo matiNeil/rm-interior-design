@@ -14,11 +14,12 @@ export const brand = {
     "We don't just design spaces — we define how they feel.",
   location: "Harare, Zimbabwe",
   regionsServed: "Harare & Zimbabwe wide, plus remote and international projects",
-  phone: "+263 77 123 4567",
-  whatsapp: "263771234567",
-  email: "studio@rminteriordesign.com",
-  instagram: "@rminteriordesign",
-  instagramUrl: "https://instagram.com/rminteriordesign",
+  phone: "+263 71 967 9440",
+  whatsapp: "263719679440",
+  email: "info@rminteriordesigns.co.zw",
+  instagram: "@rm_interior_design_firm",
+  instagramUrl:
+    "https://www.instagram.com/rm_interior_design_firm?igsh=ZXQ4enJ2azE2MWxk&utm_source=qr",
   facebookUrl: "https://facebook.com/rminteriordesign",
   address: "Harare, Zimbabwe",
 };

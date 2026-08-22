@@ -12,8 +12,7 @@ const team = [
   {
     name: brand.founder,
     role: "Founder & Creative Director",
-    image:
-      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=800&q=80&auto=format&fit=crop",
+    image: "/ruth-founder.jpg",
   },
 ];
 

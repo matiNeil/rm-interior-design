@@ -18,12 +18,12 @@ export default function Home() {
       {/* Hero */}
       <section className="relative flex min-h-[92vh] items-end overflow-hidden bg-charcoal text-ivory">
         <Image
-          src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=2200&q=80&auto=format&fit=crop"
+          src="/hero-background.jpg"
           alt="A minimal, light-filled interior living space"
           fill
           priority
           sizes="100vw"
-          className="object-cover opacity-70"
+          className="object-cover object-bottom opacity-70"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-charcoal/90 via-charcoal/20 to-charcoal/40" />
 
